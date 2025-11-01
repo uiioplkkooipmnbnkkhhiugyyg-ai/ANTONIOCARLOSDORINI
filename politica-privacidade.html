@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - ANTONIO CARLOS DORINI</title>
+    <link rel="icon" href="imagens/favicon.webp" type="image/x-icon">
+    <meta name="description" content="Política de Privacidade para ANTONIO CARLOS DORINI. Saiba como coletamos, usamos e protegemos suas informações.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2d5016;
+            --secondary: #8db860;
+            --accent: #5a7d3e;
+            --light: #f8f9f7;
+            --gray: #6c757d;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--secondary);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--secondary);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1722312498641-95ab962a7231?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1171');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Content Section */
+        .content-section {
+            padding: 80px 0;
+        }
+
+        .content-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 40px;
+            text-align: center;
+            color: var(--primary);
+            position: relative;
+        }
+
+        .content-section h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .policy-content {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .policy-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            margin: 30px 0 15px;
+            color: var(--primary);
+        }
+
+        .policy-content h3:first-child {
+            margin-top: 0;
+        }
+
+        .policy-content p {
+            margin-bottom: 15px;
+            color: var(--gray);
+        }
+
+        .policy-content ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .policy-content ul li {
+            margin-bottom: 10px;
+            color: var(--gray);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+
+        .footer-column p, .footer-column a {
+            color: #ccc;
+            margin-bottom: 10px;
+            display: block;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-column a:hover {
+            color: var(--secondary);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 20px;
+                justify-content: center;
+            }
+
+            nav ul li {
+                margin: 0 10px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .content-section {
+                padding: 50px 0;
+            }
+
+            .content-section h2 {
+                font-size: 30px;
+            }
+
+            .policy-content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">ANTONIO CARLOS <span>DORINI</span></a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="index.html#services">Atividades</a></li>
+                        <li><a href="index.html#about">Sobre</a></li>
+                        <li><a href="index.html#contact">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Política de Privacidade</h1>
+            <p>Saiba como protegemos e utilizamos suas informações</p>
+        </div>
+    </section>
+
+    <!-- Policy Content -->
+    <section class="content-section">
+        <div class="container">
+            <div class="policy-content">
+                <h3>Introdução</h3>
+                <p>ANTONIO CARLOS DORINI ("nós", "nosso" ou "nossa") está comprometido em proteger sua privacidade. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você visita nosso site ou interage conosco.</p>
+
+                <h3>Informações que Coletamos</h3>
+                <p>Podemos coletar informações pessoais que você nos fornece voluntariamente quando:</p>
+                <ul>
+                    <li>Entra em contato conosco por e-mail ou telefone</li>
+                    <li>Solicita informações sobre nossos serviços</li>
+                    <li>Preenche formulários em nosso site</li>
+                </ul>
+                <p>Estas informações podem incluir seu nome, endereço de e-mail, número de telefone e quaisquer outros detalhes que você optar por fornecer.</p>
+
+                <h3>Como Usamos Suas Informações</h3>
+                <p>Utilizamos as informações coletadas para:</p>
+                <ul>
+                    <li>Responder às suas consultas e fornecer suporte ao cliente</li>
+                    <li>Enviar informações sobre nossos serviços, com seu consentimento</li>
+                    <li>Melhorar nosso site e serviços</li>
+                    <li>Cumprir obrigações legais</li>
+                </ul>
+
+                <h3>Compartilhamento de Informações</h3>
+                <p>Não vendemos, comercializamos ou transferimos suas informações pessoais para terceiros, exceto:</p>
+                <ul>
+                    <li>Para prestadores de serviços confiáveis que nos auxiliam em nossas operações</li>
+                    <li>Quando exigido por lei ou para proteger nossos direitos, propriedade ou segurança</li>
+                    <li>Em conexão com uma transferência de negócios, como fusão ou aquisição</li>
+                </ul>
+
+                <h3>Segurança de Dados</h3>
+                <p>Implementamos medidas de segurança apropriadas para proteger suas informações pessoais contra acesso, alteração, divulgação ou destruição não autorizada. No entanto, nenhum método de transmissão pela Internet ou armazenamento eletrônico é 100% seguro, e não podemos garantir segurança absoluta.</p>
+
+                <h3>Seus Direitos</h3>
+                <p>Você tem o direito de:</p>
+                <ul>
+                    <li>Acessar as informações pessoais que mantemos sobre você</li>
+                    <li>Solicitar a correção de informações imprecisas</li>
+                    <li>Solicitar a exclusão de suas informações pessoais</li>
+                    <li>Retirar o consentimento a qualquer momento quando confiamos em seu consentimento para processar suas informações pessoais</li>
+                </ul>
+
+                <h3>Alterações a Esta Política de Privacidade</h3>
+                <p>Podemos atualizar nossa Política de Privacidade periodicamente. Notificaremos você sobre quaisquer alterações publicando a nova Política de Privacidade nesta página e atualizando a data da "Última Atualização".</p>
+
+                <h3>Contato</h3>
+                <p>Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco:</p>
+                <ul>
+                    <li>Por correio: FAZ ESTRADA VICINAL DA SP 147 A SP 300, SN - ZONA RURAL - CEP 18590-000</li>
+                    <li>Proprietário: ANTONIO CARLOS DORINI</li>
+                </ul>
+
+                <p><strong>Última Atualização:</strong> Outubro de 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ANTONIO CARLOS DORINI</h3>
+                    <p>Produção sustentável de bovinos na região de Estrada Vicinal. Comprometidos com a qualidade e o bem-estar animal.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Links Rápidos</h3>
+                    <a href="index.html">Início</a>
+                    <a href="index.html#services">Atividades</a>
+                    <a href="index.html#about">Sobre Nós</a>
+                    <a href="index.html#contact">Contato</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <a href="politica-privacidade.html">Política de Privacidade</a>
+                    <a href="termos-uso.html">Termos de Uso</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Informações de Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> FAZ ESTRADA VICINAL DA SP 147 A SP 300, SN</p>
+                    <p>ZONA RURAL - CEP 18590-000</p>
+                    <p><i class="fas fa-user"></i> ANTONIO CARLOS DORINI</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 ANTONIO CARLOS DORINI. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
